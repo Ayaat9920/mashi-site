@@ -7,15 +7,15 @@
 <title>ماشي</title>
 <!--
   GitHub Pages answers every missing path on the site with this page, and only this one
-  (a 404.html inside a folder is never used). The web app (scripts/web-app.js) lives in
-  an unlisted folder, and its screens are paths inside it (/login, /request…), so a reload
+  (a 404.html inside a folder is never used). The web apps (scripts/web-app.js: «ماشي» and «كابتن ماشي») live in
+  unlisted folders, and their screens are paths inside them (/login, /request…), so a reload
   on one of them lands here: send it back to the app's start, which opens the right screen
   for the session. The folder's name is not written here — only its shape — so this
   public page doesn't give the link away.
 -->
 <script>
   (function () {
-    var match = location.pathname.match(/^\/mashi-site\/(app-[a-z0-9-]+)\//);
+    var match = location.pathname.match(/^\/mashi-site\/((?:app|captain)-[a-z0-9-]+)\//);
     if (match) location.replace('/mashi-site/' + match[1] + '/');
   })();
 </script>
