@@ -210,10 +210,10 @@
       const wide = map.w > 900;
       const near = wide ? 1.15 : 0.8;
       const a = route.point(0), b = route.point(1);
-      const far = Math.min((map.h * (wide ? 0.68 : 0.34)) / Math.abs(b.y - a.y), 0.6);
+      const far = Math.min((map.h * (wide ? 0.68 : 0.23)) / Math.abs(b.y - a.y), 0.6);
       const out = smooth(range(p, 0.2, 0.36)), back = smooth(range(p, 0.48, 0.6));
       // The whole route needs the middle of the screen, clear of the phone.
-      const at = wide ? [mix(mix(0.4, 0.5, out), 0.4, back), 0.52] : [0.5, 0.46];
+      const at = wide ? [mix(mix(0.4, 0.5, out), 0.4, back), 0.52] : [0.5, 0.48];
       const car = p < 0.5 ? null : smooth(range(p, 0.52, 0.88));
       const c = route.point(car ?? 0);
       const follow = { x: c.x, y: c.y };
@@ -236,7 +236,7 @@
     const cursor = { p: 0 };
     gsap.to(cursor, {
       p: 1, ease: 'none', onUpdate: () => show(cursor.p),
-      scrollTrigger: { trigger: journey, start: 'top top', end: 'bottom bottom', scrub: 0.7 },
+      scrollTrigger: { trigger: journey, start: 'top top', end: 'bottom bottom', scrub: 0.5 },
     });
     show(0);
   }

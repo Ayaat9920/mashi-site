@@ -101,7 +101,7 @@ p { text-wrap: pretty; }
 .journey .phone { position: relative; aspect-ratio: 1 / 2; }
 .journey .phone img:not(:first-child) { display: none; }
 
-.motion .journey { height: 520vh; }
+.motion .journey { height: 240vh; }
 .motion .journey .hold { position: sticky; top: 0; height: 100vh; height: 100svh; padding: 0; overflow: hidden; }
 .motion .journey canvas { display: block; position: absolute; inset: 0; width: 100%; height: 100%; }
 .motion .journey .hold::after { content: ""; position: absolute; inset: 0; background: linear-gradient(270deg, #F1F1EF 16%, rgba(241, 241, 239, .82) 32%, rgba(241, 241, 239, 0) 47%); }
@@ -182,7 +182,7 @@ footer .fine :last-child { margin-inline-start: auto; }
 .node[data-node=mashi] img { width: 96px; margin-inline: auto; }
 .node[data-node=mashi] span { color: #E7DFFB; }
 .token { position: absolute; left: 0; top: 0; background: var(--ink); color: #fff; font-weight: 700; border-radius: 99px; padding: 6px 20px; opacity: 0; z-index: 1; font-variant-numeric: tabular-nums; }
-.motion .flow { height: 480vh; }
+.motion .flow { height: 290vh; }
 .motion .flow .hold { position: sticky; top: 0; height: 100vh; height: 100svh; padding: 76px 0 0; display: flex; align-items: center; overflow: hidden; }
 .motion .flow .wrap { width: 100%; row-gap: 12px; }
 .motion .stage { max-height: calc(100svh - 190px); }
@@ -354,7 +354,7 @@ footer .pages .link:is(:hover, [aria-current]) { background-size: 100% 2px; }
   .btn { padding-inline: 24px; }
 
   .journey .wrap { grid-template-columns: 1fr; }
-  .motion .journey .hold::after { background: linear-gradient(180deg, #F1F1EF 26%, rgba(241, 241, 239, 0) 44%); }
+  .motion .journey .hold::after { background: linear-gradient(180deg, #F1F1EF 24%, rgba(241, 241, 239, 0) 35%); }
   .motion .journey .wrap { display: block; }
   .motion .steps { height: 34svh; margin-top: 24px; }
   .motion .step { justify-content: flex-start; }
