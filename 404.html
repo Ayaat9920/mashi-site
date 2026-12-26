@@ -15,8 +15,8 @@
 -->
 <script>
   (function () {
-    var match = location.pathname.match(/^\/mashi-site\/((?:app|captain)-[a-z0-9-]+)\//);
-    if (match) location.replace('/mashi-site/' + match[1] + '/');
+    var match = location.pathname.match(/^\/((?:app|captain)-[a-z0-9-]+)\//);
+    if (match) location.replace('/' + match[1] + '/');
   })();
 </script>
 <style>

@@ -1,0 +1,163 @@
+<!doctype html>
+<!-- مولّدة: عدّل web/site-src/riders.html وشغّل npm run site:build -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ماشي للركاب — اعرف سعر رحلتك قبل أن تطلبها</title>
+<meta name="description" content="سعر ثابت قبل الطلب، وبطاقة للسائق والسيارة، ورابط متابعة للأهل، ورقم هاتف مخفي. رحلات داخل ست مناطق في شمال البصرة.">
+<meta name="theme-color" content="#EFE7FE">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_IQ">
+<meta property="og:site_name" content="ماشي">
+<meta property="og:title" content="ماشي للركاب — اعرف سعر رحلتك قبل أن تطلبها">
+<meta property="og:description" content="سعر ثابت قبل الطلب، وبطاقة للسائق والسيارة، ورابط متابعة للأهل، ورقم هاتف مخفي. رحلات داخل ست مناطق في شمال البصرة.">
+<meta property="og:image" content="https://mashiiraq.com/site/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="site/icon.png">
+<link rel="apple-touch-icon" href="site/icon.png">
+<link rel="preload" href="site/tajawal-700.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="site/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ماشي","alternateName":"Mashi","email":"mashiapp.iq@gmail.com","areaServed":"شمال البصرة، العراق"}</script>
+<script src="site/lib/gsap.min.js" defer></script>
+<script src="site/lib/ScrollTrigger.min.js" defer></script>
+<script src="site/lib/SplitText.min.js" defer></script>
+<script src="site/map.js" defer></script>
+<script src="site/site.js" defer></script>
+</head>
+<body class="light">
+<a class="skip" href="#main">الانتقال إلى المحتوى</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="./"><img src="site/wordmark-yellow.webp" width="480" height="241" alt="ماشي، الصفحة الرئيسية"><img src="site/wordmark-purple.webp" width="480" height="241" alt=""></a>
+    <a class="burger" href="#pages" aria-label="القائمة"><i></i><i></i><i></i></a>
+  </div>
+</header>
+
+<dialog class="menu dark" aria-label="القائمة">
+  <div class="wrap">
+    <div class="bar"><img src="site/wordmark-yellow.webp" width="480" height="241" alt=""><button class="burger" type="button" aria-label="إغلاق القائمة"><i></i><i></i></button></div>
+    <ul>
+      <li><a href="./"><strong>الرئيسية</strong><span>رحلة واحدة من أولها إلى آخرها</span></a></li>
+      <li><a href="riders.html" aria-current="page"><strong>للركاب</strong><span>السعر والأمان ومناطق الخدمة</span></a></li>
+      <li><a href="captains.html"><strong>للسائقين</strong><span>الانضمام والأرباح والمحفظة</span></a></li>
+      <li><a href="partners.html"><strong>للشركاء</strong><span>الدفع الإلكتروني والأعمال والاستثمار</span></a></li>
+      <li><a href="about.html"><strong>من نحن</strong><span>ما نبنيه، وأين وصلنا</span></a></li>
+      <li><a href="about.html#contact"><strong>تواصل معنا</strong><span>واتساب والبريد</span></a></li>
+    </ul>
+  </div>
+</dialog>
+
+<main id="main">
+  <section class="opener o-riders">
+    <canvas data-route="hartha,dayr" data-scale="0.5" data-at="0.76,0.72" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <div class="inner">
+        <h1 data-rise>اعرف سعر رحلتك قبل أن تطلبها</h1>
+        <p class="lead" data-after>حدّد نقطة اللقاء والوجهة، وراجع الطريق والسعر، ثم أكّد الطلب.</p>
+        <div class="actions" data-after>
+        <!-- PLAY: هنا يصير زر «تنزيل من Google Play» -->
+        <a class="btn" href="https://wa.me/9647756747909?text=مرحباً، أرغب بمعرفة موعد إطلاق تطبيق ماشي." rel="noopener">اسأل عن موعد الإطلاق</a>
+        <span class="soon">قريبًا على Google Play</span>
+        </div>
+      </div>
+      <div class="phone" data-after><img src="site/price.webp" width="640" height="1280" alt="شاشة مراجعة الرحلة في تطبيق ماشي، وفيها المسار والسعر الثابت"></div>
+    </div>
+  </section>
+
+  <section class="safe" id="safety">
+    <div class="wrap">
+      <div>
+        <h2 data-rise>أهلك يعرفون أين أنت</h2>
+        <ul class="rows" data-rows>
+          <li><h3>رابط متابعة للأهل</h3><p>أرسله لمن تثق به ليرى الرحلة على الخريطة من المتصفح، دون تنزيل التطبيق. ويمكن إيقافه في أي وقت.</p></li>
+          <li><h3>بطاقة السائق والسيارة</h3><p>الاسم والصورة ونوع السيارة ولونها ورقم اللوحة قبل أن تركب. وإذا لم تطابق ما تراه، فالإبلاغ متاح فورًا.</p></li>
+          <li><h3>رقم هاتفك مخفي</h3><p>المراسلة داخل التطبيق، ولا يرى السائق رقمك ما لم تختر إظهاره.</p></li>
+          <li><h3>سائقون تُراجَع وثائقهم</h3><p>يراجع فريق ماشي هوية كل سائق ورخصته وتسجيل سيارته قبل قبوله.</p></li>
+        </ul>
+      </div>
+      <div class="shared" data-open role="img" aria-label="مثال: رسالة فيها رابط الرحلة، وصفحة المتابعة كما يراها الأهل">
+        <p class="bubble">أنا في الطريق، تابعوا رحلتي من هنا<b>رحلتي على ماشي</b></p>
+        <div class="live">
+          <canvas data-route="qurna,madina"></canvas>
+          <div><strong>الرحلة جارية</strong><span>من القرنة إلى المدينة</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="say dark" aria-label="للعائلات">
+    <div class="wrap"><p data-read>صُمّم ماشي ليطمئن من في السيارة، ومن ينتظر في البيت.</p></div>
+  </section>
+
+  <section class="talks">
+    <div class="wrap">
+      <div class="phone"><img src="site/chat.webp" width="640" height="1280" loading="lazy" alt="محادثة بين الراكب والسائق داخل التطبيق"></div>
+      <div>
+        <h2 data-rise>كل ما تحتاجه الرحلة في مكان واحد</h2>
+        <ul class="rows" data-rows>
+          <li><h3>رسائل وردود جاهزة</h3><p>تُفتح المحادثة عند قبول الطلب، وتُغلق بانتهاء الرحلة.</p></li>
+          <li><h3>أماكن محفوظة</h3><p>المنزل والعمل بضغطة واحدة، ووصف لنقطة اللقاء يساعد السائق على الوصول.</p></li>
+          <li><h3>تقييم بعد كل رحلة</h3><p>تقييمك يحدد من يحصل على شارة «سائق موصى به».</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" id="areas">
+    <div class="wrap">
+      <h2 data-rise>ست مناطق في شمال البصرة</h2>
+      <p class="lead">تبدأ الرحلة وتنتهي داخل هذه المناطق.</p>
+      <ul>
+        <li data-rise>الهارثة</li>
+        <li data-rise>الدير</li>
+        <li data-rise>القرنة</li>
+        <li data-rise>المدينة</li>
+        <li data-rise>الثغر</li>
+        <li data-rise>الشرش</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="wrap">
+      <h2 data-rise>أسئلة الركاب</h2>
+      <ul class="rows" data-rows>
+        <!-- PLAY: يتبدّل الجواب لمن ينزل التطبيق -->
+        <li><h3>متى يتوفر التطبيق؟</h3><p>قريبًا على Google Play لأجهزة أندرويد.</p></li>
+        <li><h3>هل ماشي للنساء فقط؟</h3><p>التطبيق متاح للجميع، مع اهتمام خاص براحة النساء والعائلات.</p></li>
+        <li><h3>هل يمكن الذهاب إلى مركز البصرة؟</h3><p>ليس حاليًا. نقطة الانطلاق والوجهة داخل مناطق الخدمة في شمال البصرة.</p></li>
+        <li><h3>ماذا لو واجهت مشكلة في الرحلة؟</h3><p>يمكن الإبلاغ عنها من التطبيق خلال ثلاثة أيام، ويراجعها فريق ماشي. والدعم متاح عبر واتساب والبريد.</p></li>
+        <li><h3>كيف يُنشأ الحساب؟</h3><p>برقم هاتف عراقي ورمز تحقق عبر واتساب أو رسالة نصية، دون كلمة مرور. الحد الأدنى للعمر 16 سنة.</p></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="dark">
+  <div class="wrap">
+    <div class="talk">
+      <img src="site/wordmark-yellow.webp" width="480" height="241" alt="ماشي" loading="lazy">
+      <div>
+        <a class="link" href="https://wa.me/9647756747909" rel="noopener">واتساب <bdi dir="ltr">0775 674 7909</bdi></a>
+        <a class="link" href="mailto:mashiapp.iq@gmail.com"><bdi dir="ltr">mashiapp.iq@gmail.com</bdi></a>
+      </div>
+    </div>
+    <nav class="pages" id="pages" aria-label="صفحات الموقع">
+      <a class="link" href="./">الرئيسية</a>
+      <a class="link" href="riders.html" aria-current="page">للركاب</a>
+      <a class="link" href="captains.html">للسائقين</a>
+      <a class="link" href="partners.html">للشركاء</a>
+      <a class="link" href="about.html">من نحن</a>
+    </nav>
+    <div class="fine">
+      <a class="link" href="privacy.html">سياسة الخصوصية</a>
+      <a class="link" href="terms.html">شروط الاستخدام</a>
+      <a class="link" href="delete-account.html">حذف الحساب</a>
+      <a class="link" href="https://www.openstreetmap.org/copyright" rel="noopener">بيانات الخريطة © المساهمون في OpenStreetMap</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
