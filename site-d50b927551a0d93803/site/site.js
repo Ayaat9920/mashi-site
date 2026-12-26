@@ -199,11 +199,11 @@
 
     function show(p) {
       progress = p;
-      const step = p < 0.24 ? 0 : p < 0.5 ? 1 : p < 0.86 ? 2 : 3;
+      const step = p < 0.5 ? 0 : 1;
       if (step !== active) {
         active = step;
         steps.forEach((el, i) => el.classList.toggle('is-now', i === step));
-        screens.forEach((el, i) => el.classList.toggle('is-now', i === Math.min(step, screens.length - 1)));
+        screens.forEach((el, i) => el.classList.toggle('is-now', i === step));
       }
       const { route } = map;
       if (!route || !map.w) return;
@@ -211,23 +211,21 @@
       const near = wide ? 1.15 : 0.8;
       const a = route.point(0), b = route.point(1);
       const far = Math.min((map.h * (wide ? 0.68 : 0.23)) / Math.abs(b.y - a.y), 0.6);
-      const out = smooth(range(p, 0.2, 0.36)), back = smooth(range(p, 0.48, 0.6));
+      const back = smooth(range(p, 0.4, 0.62));
+      const car = p < 0.4 ? null : smooth(range(p, 0.4, 0.97));
       // The whole route needs the middle of the screen, clear of the phone.
-      const at = wide ? [mix(mix(0.4, 0.5, out), 0.4, back), 0.52] : [0.5, 0.48];
-      const car = p < 0.5 ? null : smooth(range(p, 0.52, 0.88));
+      const at = wide ? [mix(0.5, 0.4, back), 0.52] : [0.5, 0.48];
       const c = route.point(car ?? 0);
-      const follow = { x: c.x, y: c.y };
-      const middle = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 };
       map.state = {
-        start: smooth(range(p, 0.01, 0.09)),
-        drawn: smooth(range(p, 0.27, 0.44)),
-        end: smooth(range(p, 0.4, 0.46)),
+        start: smooth(range(p, 0, 0.08)),
+        drawn: smooth(range(p, 0.04, 0.38)),
+        end: smooth(range(p, 0.3, 0.38)),
         car,
         cam: {
           at,
-          s: Math.exp(mix(mix(Math.log(near), Math.log(far), out), Math.log(near * 0.8), back)),
-          x: mix(mix(a.x, middle.x, out), follow.x, back),
-          y: mix(mix(a.y, middle.y, out), follow.y, back),
+          s: Math.exp(mix(Math.log(far), Math.log(near * 0.8), back)),
+          x: mix((a.x + b.x) / 2, c.x, back),
+          y: mix((a.y + b.y) / 2, c.y, back),
         },
       };
       map.draw();
@@ -236,7 +234,9 @@
     const cursor = { p: 0 };
     gsap.to(cursor, {
       p: 1, ease: 'none', onUpdate: () => show(cursor.p),
-      scrollTrigger: { trigger: journey, start: 'top top', end: 'bottom bottom', scrub: 0.5 },
+      // It is already moving as it comes into view and still moving as it leaves, so the
+      // short hold in between never reads as a page that has stopped.
+      scrollTrigger: { trigger: journey, start: 'top 60%', end: 'bottom 75%', scrub: 0.3 },
     });
     show(0);
   }
@@ -279,7 +279,7 @@
       tl = gsap.timeline({
         defaults: { ease: 'power1.inOut' },
         scrollTrigger: {
-          trigger: flow, start: 'top top', end: 'bottom bottom', scrub: 0.6,
+          trigger: flow, start: 'top 25%', end: 'bottom 88%', scrub: 0.3,
           onUpdate: (self) => step(Math.min(3, Math.floor(self.progress * 4))),
         },
       });
